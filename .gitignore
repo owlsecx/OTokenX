@@ -1,0 +1,6 @@
+/OTokenX
+*.exe
+*.test
+*.out
+dist/
+build/
